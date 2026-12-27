@@ -11,7 +11,7 @@ Talk to your market. Ask things like:
 | "Buy one Infosys" | Reads the order back, waits for your spoken **yes**, then places it |
 
 Built with **LiveKit Agents** (voice) + **LangChain + Groq** (brain) + **Angel One SmartAPI** (data/orders).
-Same architecture as the Lauki sample — minus the RAG/Qdrant parts, so it installs much faster.
+
 
 ---
 
