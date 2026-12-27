@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "angel-voice-agent"
+version = "1.0.0"
+description = "Voice agent for Angel One: live prices, VWAP, EMAs, previous close and confirm-before-buy orders"
+requires-python = ">=3.12"
+
+dependencies = [
+    # LiveKit & Voice
+    "livekit-agents>=1.0",
+    "livekit-plugins-deepgram",
+    "livekit-plugins-inworld",
+    "livekit-plugins-langchain",
+
+    # LangChain & LLM
+    "langchain",
+    "langchain-groq",
+
+    # Angel One
+    "smartapi-python",
+    "pyotp",
+    "websocket-client",
+    "logzero",
+
+    # Data / utilities
+    "pandas",
+    "python-dotenv",
+    "pydantic-settings",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["trading_agent", "voice_agent"]
