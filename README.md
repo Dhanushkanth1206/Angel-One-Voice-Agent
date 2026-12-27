@@ -34,13 +34,13 @@ Built with **LiveKit Agents** (voice) + **LangChain + Groq** (brain) + **Angel O
 
 Watch the voice agent retrieve live stock prices, VWAP, EMA and previous closing prices using voice commands.
 
-[https://github.com/user-attachments/assets/75af4941-b060-4685-9b62-73c8c5cc719f]
+https://github.com/user-attachments/assets/75af4941-b060-4685-9b62-73c8c5cc719f
 
 ### 2. Voice-Based Stock Order Execution
 
 Watch the voice agent prepare a stock order, read back the order details, wait for spoken confirmation, and execute the order.
 
-[https://github.com/user-attachments/assets/fa5665ba-d591-4ce1-87b8-cd0dd9638ded]
+https://github.com/user-attachments/assets/fa5665ba-d591-4ce1-87b8-cd0dd9638ded
 
 ---
 
